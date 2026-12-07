@@ -1,11 +1,13 @@
 :root {
-  --bakgrunn: #F7F8F5;
-  --tekst: #182822;
-  --sekundar: #3F4D47;
-  --gronn: #235A49;
+  --bakgrunn: #F6F5F2;
+  --stein: #ECEAE5;
   --kort: #FFFFFF;
-  --kant: #E1E5DE;
-  --lysgronn: #E3ECDF;
+  --grafitt: #202322;
+  --tekst: #202322;
+  --sekundar: #535754;
+  --kant: #DEDBD5;
+  --varmhvit: #F6F4EA;
+  --kobber: #A56646;
 }
 
 * { box-sizing: border-box; }
@@ -34,25 +36,28 @@ header.topp {
   margin-bottom: 28px;
 }
 
-header.topp img {
-  width: 56px;
-  height: 56px;
-  border-radius: 13px;
-  border: 1px solid var(--kant);
+header.topp {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--kant);
 }
+
+header.topp .logo { display: block; line-height: 0; }
+header.topp .logo img { display: block; width: 140px; height: auto; }
 
 header.topp a { color: inherit; text-decoration: none; }
 header.topp .navn { font-weight: 600; font-size: 20px; }
 header.topp .under { color: var(--sekundar); font-size: 15px; }
 
-h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h1 { font-size: 30px; font-weight: 600; letter-spacing: -0.4px; line-height: 1.2; margin: 0 0 8px; }
 h2 { font-size: 21px; margin: 36px 0 8px; }
 h3 { font-size: 17px; margin: 24px 0 4px; }
 
 p, li { color: var(--tekst); }
 .liten { color: var(--sekundar); font-size: 15px; }
 
-a { color: var(--gronn); }
+a { color: var(--grafitt); text-decoration-color: var(--kobber); text-underline-offset: 3px; }
 
 .kort {
   background: var(--kort);
@@ -62,7 +67,7 @@ a { color: var(--gronn); }
   margin: 16px 0;
 }
 
-.kort.gronn { background: var(--lysgronn); border-color: var(--lysgronn); }
+.kort.stein { background: var(--stein); border-color: var(--stein); }
 .kort p:first-child, .kort h2:first-child, .kort h3:first-child { margin-top: 0; }
 .kort p:last-child { margin-bottom: 0; }
 
@@ -78,15 +83,15 @@ nav.lenker a {
   min-height: 44px;
   padding: 10px 18px;
   border-radius: 12px;
-  background: var(--gronn);
-  color: #fff;
+  background: var(--grafitt);
+  color: var(--varmhvit);
   text-decoration: none;
   font-weight: 600;
 }
 
 nav.lenker a.lys {
   background: var(--kort);
-  color: var(--gronn);
+  color: var(--grafitt);
   border: 1px solid var(--kant);
 }
 
