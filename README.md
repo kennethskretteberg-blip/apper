@@ -1,3 +1,3 @@
 # Apper
 
-Nettsider (personvern og støtte) for Kenneth Skretteberg sine iPhone-apper. Kilde: nettside/ i ukestikk-repoet.
+Ukestikk-sidene er flyttet til https://l8code.no/ukestikk/. Sidene her sender videre dit, fordi eldre versjoner av appen og App Store peker hit. Ikke slett dem.
